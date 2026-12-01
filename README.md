@@ -4,10 +4,10 @@ A full-stack Warehouse Management System built with **React + TypeScript** (UI) 
 
 ## Repositories & Hosted Services
 
-- **UI Repository:** `https://github.com/<your-username>/wms-ui`
-- **API Repository:** `https://github.com/<your-username>/wms-api` (see [API Setup README](https://github.com/<your-username>/wms-api/blob/main/README.md))
-- **Hosted UI / Login URL:** `https://<your-app>.vercel.app`
-- **Hosted API URL:** `https://<your-api>.onrender.com`
+- **UI Repository:** `https://github.com/Riyakuila/Warehouse-ui`
+- **API Repository:** `https://github.com/Riyakuila/Warehouse-api` 
+- **Hosted UI / Login URL:** `https://warehouse-ui-black.vercel.app/`
+- **Hosted API URL:** `https://warehouse-api-vsos.onrender.com/`
 - **Documentation:** [DESIGN.md](./DESIGN.md) | [AI_USAGE.md](./AI_USAGE.md)
 
 ## Supported Runtimes
